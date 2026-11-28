@@ -1,0 +1,14 @@
+# Ambiente virtual
+.venv/
+.venv-1/
+venv/
+
+# Dados grandes (baixar do DATASUS, ver README)
+*.dbc
+*.dbf
+*.csv
+
+# Python e Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
