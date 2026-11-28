@@ -21,6 +21,7 @@ Os arquivos de dados originais (`.dbc`, `.dbf`, `.csv`) não estão armazenados 
 
 ## Estrutura do repositório
 
+```text
 T3_projeto_integrado/
 │
 ├── notebooks/
@@ -42,6 +43,7 @@ T3_projeto_integrado/
 ├── .gitignore
 ├── README.md
 └── ipynb
+```
 
 ## Scripts SQL
 
